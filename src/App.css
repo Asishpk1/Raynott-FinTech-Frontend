@@ -1,0 +1,40 @@
+html,body{
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+  background-color: rgb(2, 6, 23);
+}
+
+.blink-fade {
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0%   { opacity: 0.95 }
+  50%  { opacity: 0.4 }
+  100% { opacity: 0.95 }
+}
+
+@media(max-width:700px){
+  .main-text{
+    font-size: 15px !important;
+  }
+  .market{
+    width: 90% !important;
+  }
+  .news{
+    font-size: 15px;
+  }
+  .news1{
+    font-size: 12px;
+  }
+  .quote-img{
+    width: 50% !important;
+  }
+  .contact-photo{
+    width: 100% !important;
+  }
+  .contact-input{
+    width: 70% !important;
+  }
+}
